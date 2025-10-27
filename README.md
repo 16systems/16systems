@@ -1,16 +1,21 @@
-## Hi there 👋
+# 🤖 16 Systems - Simple solutions for your most complex problems
 
-<!--
-**16systems/16systems** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**16 Systems** is an Australian tech company focused on building innovative solutions in **Open Data**, **Systems Engineering**, and **Cybersecurity**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏗️ Latest Update
+
+Our robots are still being assembled, and our peaople laying the groundwork for our future projects.  
+Stay tuned as we begin releasing open source projects!
+
+---
+
+## 🌐 Connect With Us
+
+- **Website:** [https://16systems.com.au](https://16systems.com.au)
+- **GitHub:** [@16Systems](https://github.com/16Systems)
+
+---
+
+> _Engineering precision. Digital defense. Operational resilience._
